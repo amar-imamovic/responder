@@ -1,0 +1,22 @@
+# Nmap 7.99 scan initiated Tue Jun  2 07:54:14 2026 as: /usr/lib/nmap/nmap -sT -sV -sC -p- -O -oN nmap-initial-scan.txt 10.129.9.104
+Nmap scan report for 10.129.9.104
+Host is up (0.086s latency).
+Not shown: 65532 filtered tcp ports (no-response)
+PORT     STATE SERVICE    VERSION
+80/tcp   open  http       Apache httpd 2.4.52 ((Win64) OpenSSL/1.1.1m PHP/8.1.1)
+|_http-server-header: Apache/2.4.52 (Win64) OpenSSL/1.1.1m PHP/8.1.1
+|_http-title: Site doesn't have a title (text/html; charset=UTF-8).
+5985/tcp open  http       Microsoft HTTPAPI httpd 2.0 (SSDP/UPnP)
+|_http-title: Not Found
+|_http-server-header: Microsoft-HTTPAPI/2.0
+7680/tcp open  pando-pub?
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: general purpose
+Running (JUST GUESSING): Microsoft Windows 10|2019 (97%)
+OS CPE: cpe:/o:microsoft:windows_10 cpe:/o:microsoft:windows_server_2019
+Aggressive OS guesses: Microsoft Windows 10 1903 - 22H2 (97%), Microsoft Windows Server 2019 (91%), Microsoft Windows 10 1803 (89%), Microsoft Windows 10 22H2 (89%)
+No exact OS matches for host (test conditions non-ideal).
+Service Info: OS: Windows; CPE: cpe:/o:microsoft:windows
+
+OS and Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Tue Jun  2 07:58:24 2026 -- 1 IP address (1 host up) scanned in 249.89 seconds

@@ -1,0 +1,17 @@
+# license, visit http://creativecommons.org/licenses/by-sa/3.0/[33m (Status: 403)[0m [Size: 298]
+img                 [36m (Status: 301)[0m [Size: 328][34m [--> http://unika.htb/img/][0m
+css                 [36m (Status: 301)[0m [Size: 328][34m [--> http://unika.htb/css/][0m
+js                  [36m (Status: 301)[0m [Size: 327][34m [--> http://unika.htb/js/][0m
+examples            [31m (Status: 503)[0m [Size: 398]
+licenses            [33m (Status: 403)[0m [Size: 417]
+inc                 [36m (Status: 301)[0m [Size: 328][34m [--> http://unika.htb/inc/][0m
+IMG                 [36m (Status: 301)[0m [Size: 328][34m [--> http://unika.htb/IMG/][0m
+*checkout*          [33m (Status: 403)[0m [Size: 298]
+CSS                 [36m (Status: 301)[0m [Size: 328][34m [--> http://unika.htb/CSS/][0m
+Img                 [36m (Status: 301)[0m [Size: 328][34m [--> http://unika.htb/Img/][0m
+JS                  [36m (Status: 301)[0m [Size: 327][34m [--> http://unika.htb/JS/][0m
+phpmyadmin          [33m (Status: 403)[0m [Size: 417]
+webalizer           [33m (Status: 403)[0m [Size: 417]
+*docroot*           [33m (Status: 403)[0m [Size: 298]
+*                   [33m (Status: 403)[0m [Size: 298]
+con                 [33m (Status: 403)[0m [Size: 298]
